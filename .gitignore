@@ -1,0 +1,27 @@
+# --- Build output (절대 커밋 금지: exe/app은 451MB+) ---
+dist/
+build/
+win-export/
+*.exe
+*.app
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-arm/
+venv/
+
+# --- 작업/임시 ---
+test_scratch/
+*.log
+*.srt
+*.tmp
+
+# --- macOS ---
+.DS_Store
+
+# --- 에디터 ---
+.idea/
+.vscode/
